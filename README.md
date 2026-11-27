@@ -1,4 +1,4 @@
-[![Competition](https://make.fun/badge/best-flight-game-20261126-0057/Junior-Coding-ID/flight-game-musi-skyline-rally/competition.svg)](https://make.fun/c/best-flight-game-20261126-0057)
+[![Competition](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/c/best-flight-game-20261126-0057)
 [![Rank](https://make.fun/badge/best-flight-game-20261126-0057/Junior-Coding-ID/flight-game-musi-skyline-rally/rank.svg)](https://make.fun/c/best-flight-game-20261126-0057)
 [![Reward](https://make.fun/badge/best-flight-game-20261126-0057/Junior-Coding-ID/flight-game-musi-skyline-rally/reward.svg)](https://make.fun/c/best-flight-game-20261126-0057)
 
