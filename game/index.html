@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUSI SKYLINE RALLY — Ampera Precision Run</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #141b38;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    max-width: 100vw;
+    max-height: 100vh;
+    background: #2a1145;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="0"
+  aria-label="MUSI SKYLINE RALLY — Ampera Precision Run. Game penerbangan pseudo-3D: terbangkan pesawat menyusuri Sungai Musi, lewati 9 gate termasuk Jembatan Ampera, pilih jalur di tiga fork, lalu mendarat presisi di runway. Kontrol: panah atau WASD untuk naik turun dan geser, Shift throttle naik, Control atau Alt throttle turun, P jeda, R ulangi, M bisu."></canvas>
+
+<!-- Plain <script> berurutan SESUAI kontrak ARCHITECTURE.md.
+     Tanpa network request: semua file lokal, tanpa CDN, tanpa module. -->
+<script src="src/config.js"></script>
+<script src="src/math3d.js"></script>
+<script src="src/world.js"></script>
+<script src="src/flightPhysics.js"></script>
+<script src="src/input.js"></script>
+<script src="src/chaseCamera.js"></script>
+<script src="src/aircraftModel.js"></script>
+<script src="src/worldRenderer.js"></script>
+<script src="src/gateGeometry.js"></script>
+<script src="src/routeGraph.js"></script>
+<script src="src/amperaSurveyEvaluator.js"></script>
+<script src="src/landingEvaluator.js"></script>
+<script src="src/scoringSystem.js"></script>
+<script src="src/missionController.js"></script>
+<script src="src/hudRenderer.js"></script>
+<script src="src/particles.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/presentationSystem.js"></script>
+<script src="src/runResults.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
